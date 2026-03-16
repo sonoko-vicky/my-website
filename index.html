@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Menu -->
+    <nav class="top-nav">
+        <ul class="nav-links">
+            <li><a href="index.html" style="color: var(--primary-blue);">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg-animated"></div>
+        <div class="hero-content">
+            <h1 class="animate-on-scroll">Welcome to My Portfolio</h1>
+            <p class="animate-on-scroll delay-1">Web Developer & Designer</p>
+            <a href="#about" class="btn animate-on-scroll delay-2">Discover More</a>
+        </div>
+        <!-- Animated Curtain Waves -->
+        <div class="waves-container">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax-waves">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+                </g>
+            </svg>
+        </div>
+    </header>
+
+    <section id="about" class="section bg-white">
+        <div class="container animate-on-scroll">
+            <h2>About Me</h2>
+            <div class="divider"></div>
+            <p class="about-text">
+                はじめまして。ウェブサイトやアプリケーションの開発を行っています。<br>
+                シンプルかつモダンなデザインを通して、使いやすく魅力的な体験を作り出すことを目指しています。
+            </p>
+            <a href="about.html" class="btn btn-outline" style="margin-top: 30px; width: auto; padding: 12px 40px;">もっと詳しく見る</a>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-blue">
+        <div class="container animate-on-scroll">
+            <h2>Skills</h2>
+            <div class="divider divider-light"></div>
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll">
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML / CSS</h3>
+                    <p>セマンティックなマークアップとモダンなスタイリングを実現します。</p>
+                </div>
+                <div class="skill-card animate-on-scroll delay-1">
+                    <i class="fa-brands fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>動的なインタラクションやAPIの連携により機能的なWebを作ります。</p>
+                </div>
+                <div class="skill-card animate-on-scroll delay-2">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h3>Design</h3>
+                    <p>シンプルでユーザー・ファーストなUI/UXデザインを提供します。</p>
+                </div>
+            </div>
+            <a href="skills.html" class="btn btn-outline" style="margin-top: 40px; width: auto; padding: 12px 40px;">スキルの詳細を見る</a>
+        </div>
+    </section>
+
+    <!-- Parallax Section -->
+    <section class="parallax-section">
+        <div class="parallax-content animate-on-scroll">
+            <h2>Dynamic & Creative</h2>
+            <p>Make your vision come true.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-white">
+        <div class="container animate-on-scroll">
+            <h2>Contact</h2>
+            <div class="divider"></div>
+            <p>プロジェクトのご相談やお問い合わせはこちらからお気軽にどうぞ。</p>
+            <form class="contact-form">
+                <input type="text" placeholder="お名前" required>
+                <input type="email" placeholder="メールアドレス" required>
+                <textarea rows="5" placeholder="メッセージ" required></textarea>
+                <button type="submit" class="btn btn-outline">お問い合わせ</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-menu">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-sns">
+                    <h4>Follow Me</h4>
+                    <div class="sns-links">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>

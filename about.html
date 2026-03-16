@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            height: 40vh;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding-top: 80px;
+        }
+        .about-detail {
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .about-detail h3 {
+            color: var(--primary-blue);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .about-detail p {
+            margin-bottom: 20px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        .timeline {
+            margin-top: 40px;
+            border-left: 3px solid var(--primary-blue);
+            padding-left: 20px;
+        }
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -29px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background-color: white;
+            border: 3px solid var(--primary-blue);
+            border-radius: 50%;
+        }
+        .timeline-date {
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Navigation Menu -->
+    <nav class="top-nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" style="color: var(--primary-blue);">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="page-header">
+        <div class="container animate-on-scroll">
+            <h1>About Me</h1>
+            <p>私のバックグラウンドとビジョンについて</p>
+        </div>
+    </header>
+
+    <section class="section bg-white">
+        <div class="container animate-on-scroll">
+            <div class="about-detail">
+                <h3>Who I Am</h3>
+                <p>
+                    はじめまして。ウェブサイトやアプリケーションの開発を行っているエンジニア兼デザイナーです。<br>
+                    ユーザーの視点に立ち、機能性と美しさを両立させたプロダクトを作成することをモチベーションとしています。
+                    特に、シンプルかつ直感的なUIデザインと、それを支える堅牢なフロントエンド技術に強みを持っています。
+                </p>
+
+                <h3>My Approach</h3>
+                <p>
+                    私のデザイン哲学は「Less is more（少ないほど豊かである）」です。<br>
+                    複雑な情報を整理し、ユーザーが本当に必要としているものだけを際立たせることで、
+                    使いやすく記憶に残るデジタル体験を提供します。
+                    また、最新のWeb標準技術やアクセシビリティにも配慮し、すべての人が快適に利用できるWebを目指しています。
+                </p>
+
+                <h3>Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h4>Freelance Web Developer</h4>
+                        <p>様々なクライアントのコーポレートサイトやLP、Webアプリケーションのフロントエンド開発からデザインまでを一貫して担当。モダンな技術スタックを用いた高速なサイト構築に注力。</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020 - 2023</div>
+                        <h4>Front-end Engineer at Tech Agency</h4>
+                        <p>大規模なECサイトのUI改修や新規機能追加を担当。チーム開発においてコンポーネント指向を取り入れ、開発効率の向上とデザインの統一化に貢献。</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h4>Web Designer</h4>
+                        <p>デザイン事務所にて、多様な業種のWebサイトデザインおよびHTML/CSSコーディング業務に従事。ユーザー中心設計（UCD）の手法を学ぶ。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-menu">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-sns">
+                    <h4>Follow Me</h4>
+                    <div class="sns-links">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
